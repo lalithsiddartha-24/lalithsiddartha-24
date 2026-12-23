@@ -1,13 +1,14 @@
 <img src="./assets/header.svg" width="100%" alt="Lalith Siddartha"/>
 
-I'm a third-year Computer Science student (class of 2028). Most of what I know I learned by building something, breaking it, and staying up until it worked. Right now that means React and Express on the front and back, Supabase for data, and Java for DSA.
+I'm a third-year Computer Science student (class of 2028). Most of what I know I learned by building something, breaking it, and staying up until it worked. Right now I'm building GenAI applications with Python, LLM APIs and vector databases, alongside full-stack applications with React, Express and Supabase.
 
-I'm looking for a **software development internship**, ideally full-stack.
+I'm looking for a **GenAI / AI engineering or software development internship**.
 
 &nbsp;
 
 ### Now
 
+- Building a **PDF question-answering prototype** with Python, Sentence Transformers, ChromaDB and LLM APIs: document ingestion, chunking, embeddings and semantic retrieval
 - Rebuilding the **Eko Tejas** site: React 19, Express, Supabase auth, admin-only edits
 - Working through **prefix sums** on LeetCode, after finally getting comfortable with binary search
 - Planning **IssueFlow**, an issue tracker, to properly learn JWT and Postgres row-level security
@@ -18,10 +19,11 @@ I'm looking for a **software development internship**, ideally full-stack.
 
 | Project | What it is | Built with |
 |:--|:--|:--|
+| [LLM Chatbot](https://github.com/lalithsiddartha-24/LLM-Chat_Bot) | Terminal chatbot with multi-turn memory and model-directed calculator, time and note-taking tools | Python, Groq API, GPT-OSS 20B |
 | [Eko Tejas](https://github.com/lalithsiddartha-24/Eko-Tejas) | Website for an EV dealer selling two- and three-wheelers, with an admin panel for vehicle listings | React, Vite, Tailwind, Express, Supabase |
-| [AI News Generator](TODO-LINK) | Collects AI news from 29 sources (GitHub, Hugging Face, Google News, and more) into one feed | Deployed on Vercel |
-| [Space Debris Tracker](TODO-LINK) | TODO: one plain sentence on what it does | TODO |
-| [Expense Tracker](TODO-LINK) | My first full-stack app: add, edit and delete expenses | React, Tailwind, Express, MongoDB |
+| [AI Never Sleeps](https://github.com/lalithsiddartha-24/AI-never-sleeps) | Aggregates AI news, research papers and model updates into one dashboard | React, Express, SQLite, REST APIs |
+| [Space Debris Tracker](https://github.com/lalithsiddartha-24/Debris-Tracking-DashBoard) | Visualizes satellites, orbital debris and proximity alerts on a 3D Earth | React, Three.js, Node.js, MongoDB, satellite.js |
+| [Expense Tracker](https://github.com/lalithsiddartha-24/Expense_Tracker) | My first full-stack app: add, edit and delete expenses | React, Tailwind, Express, MongoDB |
 
 &nbsp;
 
@@ -41,4 +43,4 @@ Getting the frontend and the API to talk to each other on Vercel took me longer 
 
 ---
 
-<sub>Reach me on [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/) · Java · JavaScript · React · Node.js · Express · Supabase · PostgreSQL · MongoDB</sub>
+<sub>Python · GenAI · RAG · ChromaDB · Java · JavaScript · React · Node.js · Express · Supabase · PostgreSQL · MongoDB</sub>
