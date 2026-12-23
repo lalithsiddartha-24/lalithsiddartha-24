@@ -1,46 +1,66 @@
-<img src="./assets/header.svg" width="100%" alt="Lalith Siddartha"/>
+<img src="./assets/header.svg" width="100%" alt="Lalith Siddartha — GenAI and software engineering, CSE class of 2028"/>
 
-I'm a third-year Computer Science student (class of 2028). Most of what I know I learned by building something, breaking it, and staying up until it worked. Right now I'm building GenAI applications with Python, LLM APIs and vector databases, alongside full-stack applications with React, Express and Supabase.
+I’m a third-year Computer Science student who learns by building, debugging, and figuring out how things work. Currently exploring **LLMs, retrieval-augmented generation and full-stack development**.
 
-I'm looking for a **GenAI / AI engineering or software development internship**.
-
-&nbsp;
-
-### Now
-
-- Building a **PDF question-answering prototype** with Python, Sentence Transformers, ChromaDB and LLM APIs: document ingestion, chunking, embeddings and semantic retrieval
-- Rebuilding the **Eko Tejas** site: React 19, Express, Supabase auth, admin-only edits
-- Working through **prefix sums** on LeetCode, after finally getting comfortable with binary search
-- Planning **IssueFlow**, an issue tracker, to properly learn JWT and Postgres row-level security
-
-&nbsp;
-
-### Things I've built
-
-| Project | What it is | Built with |
-|:--|:--|:--|
-| [LLM Chatbot](https://github.com/lalithsiddartha-24/LLM-Chat_Bot) | Terminal chatbot with multi-turn memory and model-directed calculator, time and note-taking tools | Python, Groq API, GPT-OSS 20B |
-| [Eko Tejas](https://github.com/lalithsiddartha-24/Eko-Tejas) | Website for an EV dealer selling two- and three-wheelers, with an admin panel for vehicle listings | React, Vite, Tailwind, Express, Supabase |
-| [AI Never Sleeps](https://github.com/lalithsiddartha-24/AI-never-sleeps) | Aggregates AI news, research papers and model updates into one dashboard | React, Express, SQLite, REST APIs |
-| [Space Debris Tracker](https://github.com/lalithsiddartha-24/Debris-Tracking-DashBoard) | Visualizes satellites, orbital debris and proximity alerts on a 3D Earth | React, Three.js, Node.js, MongoDB, satellite.js |
-| [Expense Tracker](https://github.com/lalithsiddartha-24/Expense_Tracker) | My first full-stack app: add, edit and delete expenses | React, Tailwind, Express, MongoDB |
-
-&nbsp;
-
-### Along the way
-
-- Was part of a winning team at an EdgeAI hackathon
-- Shortlisted for JNTU Hack Fusion
-- Head of Design & Development for our college club's website
-
-&nbsp;
-
-### One thing I learned the hard way
-
-Getting the frontend and the API to talk to each other on Vercel took me longer than building either one. Since then I deploy early and test the connection first, before the features.
-
-&nbsp;
+**Open to GenAI, AI engineering and software development internships.**
 
 ---
 
-<sub>Python · GenAI · RAG · ChromaDB · Java · JavaScript · React · Node.js · Express · Supabase · PostgreSQL · MongoDB</sub>
+### 01 / In the lab
+
+> **PDF Question Answering · Work in progress**
+>
+> Building a RAG prototype with Python, Sentence Transformers and ChromaDB. Exploring document ingestion, chunking, semantic search, and how to ground model answers in retrieved context.
+
+### 02 / Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/lalithsiddartha-24/LLM-Chat_Bot">01 · LLM Chatbot ↗</a></strong><br/>
+<sub>GENERATIVE AI · PYTHON</sub><br/><br/>
+Terminal assistant with conversation memory and model-directed calculator, time and note-taking tools.<br/><br/>
+<code>Python</code> <code>Groq API</code> <code>GPT-OSS</code>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/lalithsiddartha-24/AI-never-sleeps">02 · AI Never Sleeps ↗</a></strong><br/>
+<sub>DATA ENGINEERING · WEB</sub><br/><br/>
+Dashboard aggregating AI news, research papers and model releases across multiple sources.<br/><br/>
+<code>React</code> <code>Express</code> <code>SQLite</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/lalithsiddartha-24/Eko-Tejas">03 · Eko Tejas ↗</a></strong><br/>
+<sub>FULL-STACK DEVELOPMENT</sub><br/><br/>
+EV dealer website with vehicle listings and admin-only editing.<br/><br/>
+<code>React</code> <code>Express</code> <code>Supabase</code>
+</td>
+<td width="50%" valign="top">
+<strong><a href="https://github.com/lalithsiddartha-24/Debris-Tracking-DashBoard">04 · Space Debris Tracker ↗</a></strong><br/>
+<sub>DATA VISUALIZATION · SPACE</sub><br/><br/>
+3D Earth dashboard for satellite tracking, orbital debris and proximity alerts.<br/><br/>
+<code>Three.js</code> <code>Node.js</code> <code>MongoDB</code>
+</td>
+</tr>
+</table>
+
+Also built: [Expense Tracker ↗](https://github.com/lalithsiddartha-24/Expense_Tracker) — my first full-stack application for managing expenses.
+
+### 03 / Toolkit
+
+| AI & Data | Engineering | Web & Databases |
+|:--|:--|:--|
+| Python · LLM APIs · RAG | Java · DSA · Git | JavaScript · React |
+| Sentence Transformers · ChromaDB | REST APIs · Problem solving | Node.js · Express · Supabase |
+| Embeddings · Prompt engineering | | PostgreSQL · MongoDB · SQLite |
+
+### 04 / Beyond the code
+
+- Part of a winning team at an EdgeAI hackathon
+- Shortlisted for JNTU Hack Fusion
+- Head of Design & Development for our college club’s website
+
+---
+
+<sub>Always learning. Currently exploring better retrieval and full-stack systems.</sub>
